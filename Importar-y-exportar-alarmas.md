@@ -1,5 +1,5 @@
 ## Exportar alarmas: 
-Copiar la carpeta `BELLSCHEDULER`, alojada en la carpeta de usuario, en un lugar diferente.
+Copiar la carpeta `BELLSCHEDULER`, alojada en la carpeta de usuario, en un lugar diferente, pendrive o nube.
 
 ## Importar alarmas: 
 Copiar la carpeta `BELLSCHEDULER`, que hayas guardado en un pendrive o la nube, en tu carpeta de usuario. Al abrir el programa verás toda tu lista de alarmas con el botón en **OFF**. Ve pulsando en el botón hasta que cambie a **ON**, de todas las que quieras activar.
