@@ -2,7 +2,7 @@
 Copiar la carpeta `BELLSCHEDULER`, alojada en la carpeta de usuario, en un lugar diferente, pendrive o nube.
 
 ## Importar alarmas: 
-Copiar la carpeta `BELLSCHEDULER`, que hayas guardado en un pendrive o la nube, en tu carpeta de usuario. Al abrir el programa verás toda tu lista de alarmas con el botón en **OFF**. Ve pulsando en el botón hasta que cambie a **ON**, de todas las que quieras activar.
+Copiar la carpeta `BELLSCHEDULER`, que hayas guardado en otro lugar, en un pendrive o la nube, en tu carpeta de usuario. Al abrir el programa verás toda tu lista de alarmas con el botón en **OFF**. Ve pulsando en el botón hasta que cambie a **ON**, de todas las que quieras activar.
 
 ### INFORMACIÓN DETALLADA
 El programa original tiene una función para crear un archivo comprimido con la lista de alarmas y los sonidos, de manera que puedes guardar la copia y restaurarla, esta versión tiene otro método y no funcionará el de la aplicación original.
